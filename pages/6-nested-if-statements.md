@@ -12,19 +12,15 @@ Let's say the requirement for riding the rollercoaster is that you need to be **
 
 </v-click>
 
-<v-click>
-
-In the first example we ask both questions and then tell the result. In the second example we start with height and only ask for age if the height requirement is satisfied.
-
-</v-click>
 
 
 ---
 layout: quote
 ---
 
-# Example 1: ask both questions
+# Rollercoaster example
 
+````md magic-move{lines:true}
 ```python
 print("Welcome to the rollercoaster!")
 height = int(input("What is your height in cm? "))
@@ -35,13 +31,6 @@ if height >= 120 and age > 12:
 else:
     print("Sorry, you cannot ride the rollercoaster")
 ```
-
-
----
-layout: quote
----
-
-# Example 2: nested
 
 ```python
 print("Welcome to the rollercoaster!")
@@ -57,10 +46,11 @@ if height >= 120:
 else:
     print("Sorry, you have to grow taller.")
 ```
+````
 
 <v-click>
 
-The `age` question is only asked **inside** the first `if`.
+The `age` question is asked **inside** the first `if`.
 
 </v-click>
 
@@ -135,7 +125,7 @@ else:
     print("Sorry, you have to grow taller.")
 ```
 
-```python {4}
+```python {4|5-10|5}
 print("Welcome to the rollercoaster!")
 height = 150
 
@@ -165,7 +155,7 @@ else:
     print("Sorry, you have to grow taller.")
 ```
 
-```python {5}
+```python {5|7}
 print("Welcome to the rollercoaster!")
 height = 150
 
@@ -282,7 +272,7 @@ else:
     print("Sorry, you have to grow taller.")
 ```
 
-```python {2}
+```python {2|4}
 print("Welcome to the rollercoaster!")
 height = 100
 

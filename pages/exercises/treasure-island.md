@@ -1,10 +1,8 @@
-
-
 ---
 layout: quote
 ---
 
-# Example 2: Treasure Island
+# Exercise: Treasure Island
 
 A choose-your-own-adventure game where the player's choices determine the ending.
 
@@ -23,6 +21,7 @@ layout: quote
 
 # Instructions
 
+
 ```mermaid {scale: 0.75}
 flowchart LR
     A["🏝️ Crossroad<br>left or right?"] -->|left| B["🌊 Lake<br>wait or swim?"]
@@ -34,28 +33,8 @@ flowchart LR
     D -->|yellow| F["💰 Found the treasure!<br>You Win!"]
     D -->|red| G["🔥 Room full of fire<br>Game Over"]
     D -->|blue| H["🐉 Room of beasts<br>Game Over"]
-    D -->|other| I["🚪 Door doesn't exist<br>Game Over"]
 ```
 
-
----
-layout: quote
----
-
-# Starting code
-
-```python
-print("Welcome to Treasure Island.")
-print("Your mission is to find the treasure.")
-
-# Step 1: Ask left or right
-
-# Step 2: if "left" → continue | elif "right" → fell in hole | else → invalid input
-
-# Step 3: if "wait" → continue | elif "swim" → trout attack | else → invalid input
-
-# Step 4: if "yellow" → treasure | elif "red" → fire | elif "blue" → beasts | else → invalid door
-```
 
 
 ---

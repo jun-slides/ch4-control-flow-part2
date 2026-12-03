@@ -1,4 +1,3 @@
-
 ---
 layout: quote
 ---
@@ -64,7 +63,7 @@ layout: quote
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.9
 ---
 
 # Starting code
@@ -96,112 +95,12 @@ print("=== Zodiac Sign Finder ===")
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.8
 ---
 
 # Solution
 
-````md magic-move {lines:true}
-```python {*}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-```
-
-```python {6-11}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-
-if (month == 3 and day >= 21) or (month == 4 and day <= 19):
-    sign = "Aries ♈"
-elif (month == 4 and day >= 20) or (month == 5 and day <= 20):
-    sign = "Taurus ♉"
-elif (month == 5 and day >= 21) or (month == 6 and day <= 20):
-    sign = "Gemini ♊"
-```
-
-```python {12-17}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-
-if (month == 3 and day >= 21) or (month == 4 and day <= 19):
-    sign = "Aries ♈"
-elif (month == 4 and day >= 20) or (month == 5 and day <= 20):
-    sign = "Taurus ♉"
-elif (month == 5 and day >= 21) or (month == 6 and day <= 20):
-    sign = "Gemini ♊"
-elif (month == 6 and day >= 21) or (month == 7 and day <= 22):
-    sign = "Cancer ♋"
-elif (month == 7 and day >= 23) or (month == 8 and day <= 22):
-    sign = "Leo ♌"
-elif (month == 8 and day >= 23) or (month == 9 and day <= 22):
-    sign = "Virgo ♍"
-```
-
-```python {18-23}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-
-if (month == 3 and day >= 21) or (month == 4 and day <= 19):
-    sign = "Aries ♈"
-elif (month == 4 and day >= 20) or (month == 5 and day <= 20):
-    sign = "Taurus ♉"
-elif (month == 5 and day >= 21) or (month == 6 and day <= 20):
-    sign = "Gemini ♊"
-elif (month == 6 and day >= 21) or (month == 7 and day <= 22):
-    sign = "Cancer ♋"
-elif (month == 7 and day >= 23) or (month == 8 and day <= 22):
-    sign = "Leo ♌"
-elif (month == 8 and day >= 23) or (month == 9 and day <= 22):
-    sign = "Virgo ♍"
-elif (month == 9 and day >= 23) or (month == 10 and day <= 22):
-    sign = "Libra ♎"
-elif (month == 10 and day >= 23) or (month == 11 and day <= 21):
-    sign = "Scorpio ♏"
-elif (month == 11 and day >= 22) or (month == 12 and day <= 21):
-    sign = "Sagittarius ♐"
-```
-
-```python {24-29}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-
-if (month == 3 and day >= 21) or (month == 4 and day <= 19):
-    sign = "Aries ♈"
-elif (month == 4 and day >= 20) or (month == 5 and day <= 20):
-    sign = "Taurus ♉"
-elif (month == 5 and day >= 21) or (month == 6 and day <= 20):
-    sign = "Gemini ♊"
-elif (month == 6 and day >= 21) or (month == 7 and day <= 22):
-    sign = "Cancer ♋"
-elif (month == 7 and day >= 23) or (month == 8 and day <= 22):
-    sign = "Leo ♌"
-elif (month == 8 and day >= 23) or (month == 9 and day <= 22):
-    sign = "Virgo ♍"
-elif (month == 9 and day >= 23) or (month == 10 and day <= 22):
-    sign = "Libra ♎"
-elif (month == 10 and day >= 23) or (month == 11 and day <= 21):
-    sign = "Scorpio ♏"
-elif (month == 11 and day >= 22) or (month == 12 and day <= 21):
-    sign = "Sagittarius ♐"
-elif (month == 12 and day >= 22) or (month == 1 and day <= 19):
-    sign = "Capricorn ♑"
-elif (month == 1 and day >= 20) or (month == 2 and day <= 18):
-    sign = "Aquarius ♒"
-else:
-    sign = "Pisces ♓"
-```
-
-```python {31}
+```python
 print("=== Zodiac Sign Finder ===")
 
 month = int(input("Birth month (1-12): "))
@@ -234,39 +133,4 @@ else:
 
 print(f"\nYour zodiac sign is: {sign}")
 ```
-
-```python {*}
-print("=== Zodiac Sign Finder ===")
-
-month = int(input("Birth month (1-12): "))
-day = int(input("Birth day (1-31): "))
-
-if (month == 3 and day >= 21) or (month == 4 and day <= 19):
-    sign = "Aries ♈"
-elif (month == 4 and day >= 20) or (month == 5 and day <= 20):
-    sign = "Taurus ♉"
-elif (month == 5 and day >= 21) or (month == 6 and day <= 20):
-    sign = "Gemini ♊"
-elif (month == 6 and day >= 21) or (month == 7 and day <= 22):
-    sign = "Cancer ♋"
-elif (month == 7 and day >= 23) or (month == 8 and day <= 22):
-    sign = "Leo ♌"
-elif (month == 8 and day >= 23) or (month == 9 and day <= 22):
-    sign = "Virgo ♍"
-elif (month == 9 and day >= 23) or (month == 10 and day <= 22):
-    sign = "Libra ♎"
-elif (month == 10 and day >= 23) or (month == 11 and day <= 21):
-    sign = "Scorpio ♏"
-elif (month == 11 and day >= 22) or (month == 12 and day <= 21):
-    sign = "Sagittarius ♐"
-elif (month == 12 and day >= 22) or (month == 1 and day <= 19):
-    sign = "Capricorn ♑"
-elif (month == 1 and day >= 20) or (month == 2 and day <= 18):
-    sign = "Aquarius ♒"
-else:
-    sign = "Pisces ♓"
-
-print(f"\nYour zodiac sign is: {sign}")
-```
-````
 

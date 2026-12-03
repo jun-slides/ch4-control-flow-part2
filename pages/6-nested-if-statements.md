@@ -57,7 +57,7 @@ The `age` question is asked **inside** the first `if`.
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # Example: tall enough and old enough
@@ -234,7 +234,7 @@ else:
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # Example: too short

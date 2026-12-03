@@ -1,5 +1,3 @@
-
-
 ---
 layout: quote
 ---
@@ -99,7 +97,7 @@ layout: quote
 
 # Flow chart
 
-```mermaid {scale: 0.8}
+```mermaid {scale: 0.7}
 flowchart LR
     A["📅 Enter year"] --> B{"year % 4<br>== 0?"}
     B -->|No| C["❌ Not a<br>leap year"]
@@ -242,7 +240,6 @@ else:
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Example: 2400
@@ -282,7 +279,7 @@ else:
     print("Not leap year")
 ```
 
-```python {2}
+```python {2|4}
 # Which year do you want to check?
 year = 2400
 
@@ -330,7 +327,7 @@ else:
     print("Not leap year")
 ```
 
-```python {4}
+```python {4|5}
 # Which year do you want to check?
 year = 2400
 
@@ -378,7 +375,7 @@ else:
     print("Not leap year")
 ```
 
-```python {5}
+```python {5|6}
 # Which year do you want to check?
 year = 2400
 
@@ -426,7 +423,7 @@ else:
     print("Not leap year")
 ```
 
-```python {6}
+```python {6|7}
 # Which year do you want to check?
 year = 2400
 
@@ -478,7 +475,6 @@ else:
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Example: 2100
@@ -518,7 +514,7 @@ else:
     print("Not leap year")
 ```
 
-```python {2}
+```python {2|4}
 # Which year do you want to check?
 year = 2100
 
@@ -566,7 +562,7 @@ else:
     print("Not leap year")
 ```
 
-```python {4}
+```python {4|5}
 # Which year do you want to check?
 year = 2100
 
@@ -614,7 +610,7 @@ else:
     print("Not leap year")
 ```
 
-```python {5}
+```python {5|6}
 # Which year do you want to check?
 year = 2100
 
@@ -662,7 +658,7 @@ else:
     print("Not leap year")
 ```
 
-```python {6}
+```python {6|9}
 # Which year do you want to check?
 year = 2100
 

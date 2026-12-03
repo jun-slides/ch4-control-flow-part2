@@ -38,8 +38,7 @@ flowchart LR
 
 
 ---
-layout: quote
-zoom: 0.8
+zoom: 0.82
 ---
 
 # Solution
@@ -205,7 +204,7 @@ else:
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.76
 ---
 
 # Example: the winning path
@@ -279,7 +278,7 @@ else:
     print("❓ That's not a valid direction. Game Over.")
 ```
 
-```python {5}
+```python {5|7}
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.\n")
 
@@ -345,7 +344,7 @@ else:
     print("❓ That's not a valid direction. Game Over.")
 ```
 
-```python {7}
+```python {7|9}
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.\n")
 
@@ -411,7 +410,7 @@ else:
     print("❓ That's not a valid direction. Game Over.")
 ```
 
-```python {9}
+```python {9|11}
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.\n")
 
@@ -477,7 +476,7 @@ else:
     print("❓ That's not a valid direction. Game Over.")
 ```
 
-```python {11}
+```python {11|13}
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.\n")
 
@@ -543,7 +542,7 @@ else:
     print("❓ That's not a valid direction. Game Over.")
 ```
 
-```python {13}
+```python {13|15}
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.\n")
 

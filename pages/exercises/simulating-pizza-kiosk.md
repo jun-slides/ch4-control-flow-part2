@@ -42,34 +42,7 @@ Your first job is to build an automatic pizza order program. Based on a user's o
 </v-clicks>
 
 
----
-layout: quote
----
 
-# Instructions
-
-```mermaid {scale: 0.55}
-flowchart LR
-    A["🍕 Pick size<br>S / M / L"] --> B["🌶️ Pepperoni?<br>Y / N"]
-    B --> C["🧀 Cheese?<br>Y / N"]
-    C --> D{"Size?"}
-    D -->|S| E["$15"]
-    D -->|M| F["$20"]
-    D -->|L| G["$25"]
-    E --> H{"Pepperoni?"}
-    F --> H
-    G --> H
-    H -->|Y, size S| I["+$2"]
-    H -->|Y, size M/L| J["+$3"]
-    H -->|N| K["no charge"]
-    I --> L{"Cheese?"}
-    J --> L
-    K --> L
-    L -->|Y| M["+$1"]
-    L -->|N| N["no charge"]
-    M --> O["🧾 Print total"]
-    N --> O
-```
 
 
 ---
@@ -1204,7 +1177,7 @@ This version has a slightly better user experience.
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/015efccb17d8?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-90 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 

@@ -32,3 +32,8 @@ src: ./pages/exercises/leap-year.md
 ---
 src: ./pages/exercises/zodiac-sign.md
 ---
+
+
+---
+src: ./pages/0-what-we-learned.md
+---

@@ -17,7 +17,6 @@ Python logic to check if a year is a leap year or not.
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Instructions
@@ -30,7 +29,7 @@ Write a program that works out whether a given year is a leap year.
 
 <v-click>
 
-A normal year has 365 days, leap years have 366, with an extra day in February. The reason why we have leap years is really fascinating, [this video](https://www.youtube.com/watch?v=xX96xng7sAE) does it more justice.
+A normal year has 365 days, leap years have 366, with an extra day in February. To learn why we have leap years, check out [this video](https://www.youtube.com/watch?v=xX96xng7sAE).
 
 </v-click>
 
@@ -713,3 +712,25 @@ Divisible by 4 and by 100, but **not** by 400, so 2100 is not a leap year.
 
 </v-click>
 
+
+
+---
+layout: quote
+zoom: 1.2
+---
+
+# Simpler solution
+
+
+```python {*|1|3-4|5-6|7-8|9-10|*} {lines:true}
+year = int(input("Enter year: "))
+
+if year % 400 == 0:
+    print("Leap year")
+elif year % 100 == 0:
+    print("Not Leap year")
+elif year % 4 == 0:
+    print("Leap year")
+else:
+    print("Not leap year")
+```

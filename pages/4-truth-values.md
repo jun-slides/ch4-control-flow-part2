@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Truth Values
@@ -15,6 +16,7 @@ This is called **implicit boolean conversion**.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Falsy values
@@ -39,6 +41,7 @@ Everything else is **truthy**: non-zero numbers, non-empty strings, non-empty co
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Checking with bool()
@@ -63,6 +66,7 @@ bool([1, 2])   # True
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Writing cleaner code
@@ -131,6 +135,7 @@ if items:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # The trap: a bare literal in a boolean test
@@ -150,6 +155,7 @@ if day == "saturday" or day == "sunday":
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Watch it go wrong

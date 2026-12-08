@@ -18,6 +18,7 @@ Using multiple `if` statements and using `if/elif` are **NOT the same thing**. T
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # When you need multiple if
@@ -52,6 +53,7 @@ print("--- End of Report ---")
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Health report: all three warnings
@@ -310,6 +312,7 @@ print("--- End of Report ---")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # What if we used elif instead?
@@ -333,7 +336,7 @@ With `elif`, if heart rate is high, Python **stops checking** and never reports 
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 0.88
 ---
 
 # When you need multiple if
@@ -372,6 +375,7 @@ If we used `elif`, you could only ever add ONE topping, because Python stops aft
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # When you need elif
@@ -400,6 +404,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # What if we replace elif with if?

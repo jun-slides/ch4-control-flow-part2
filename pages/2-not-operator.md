@@ -23,6 +23,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 1: Checking the weather
@@ -79,6 +80,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 2: Account access

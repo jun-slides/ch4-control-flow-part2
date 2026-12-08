@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Combining multiple and / or together
@@ -15,7 +16,6 @@ When you mix `and` and `or`, use **parentheses** `()` to make your logic clear, 
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Example 1: Zodiac sign check
@@ -53,7 +53,7 @@ The parentheses group the logic: `(October AND day >= 23)` is one check, `(Novem
 
 ---
 layout: quote
-zoom: 1.2
+zoom: 1.3
 ---
 
 # Example: a Scorpio
@@ -195,7 +195,7 @@ The first group was `False`, but the second was `True`, so the whole `or` is `Tr
 
 ---
 layout: quote
-zoom: 1.2
+zoom: 1.3
 ---
 
 # Example: not a Scorpio
@@ -380,7 +380,7 @@ else:
 
 ---
 layout: quote
-zoom: 1.2
+zoom: 1.3
 ---
 
 # Example: a student, 6 hours away
@@ -522,7 +522,7 @@ else:
 
 ---
 layout: quote
-zoom: 1.2
+zoom: 1.3
 ---
 
 # Example: a tutor, 2 hours away

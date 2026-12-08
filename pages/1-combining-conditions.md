@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Combining Conditions
@@ -22,6 +23,7 @@ Python gives us two operators to handle this: `and` and `or`.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # and: both sides must be True
@@ -53,6 +55,7 @@ Think of `and` like a checklist: **every box must be ticked**.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Example 1: Movie rating check
@@ -93,6 +96,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: allowed in
@@ -222,6 +226,7 @@ Both sides were `True`, so the whole condition is `True`.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: too young
@@ -350,6 +355,7 @@ One side was `False`, so the whole `and` is `False`, even though the ticket was 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Example 2: Username and password login
@@ -382,23 +388,14 @@ else:
 
 </v-click>
 
-<v-click>
 
-[QUESTION] Why does the else message say "Invalid username or password" instead of telling you which one was wrong?
-
-</v-click>
-
-<v-click>
-
-**Answer:** For security. You don't want to reveal which one was correct.
-
-</v-click>
 
 
 
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # or: at least one side must be true
@@ -430,6 +427,7 @@ Think of `or` like having multiple keys to a door: **any one of them will open i
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 1: Weekend check
@@ -456,9 +454,10 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
-# Example: Sunday
+# Example: sunday
 
 Say the user types `sunday`:
 
@@ -554,9 +553,10 @@ The first side was `False`, but the second was `True`, and that is enough for `o
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
-# Example: Monday
+# Example: monday
 
 This time the user types `monday`:
 
@@ -655,6 +655,7 @@ Both sides were `False`, so the whole `or` is `False`.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Example 2: Free shipping
